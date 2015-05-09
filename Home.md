@@ -19,4 +19,7 @@ The display of seats are color coded:
 * Green - Available Seats
 * Grey - Unavailable or reserved seats
 * Other colors - Your current selection of seats
+
+
+
 ![](http://i.imgur.com/aEVnn1N.jpg)
