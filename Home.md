@@ -10,7 +10,7 @@ Change your seat formation by clicking the arrows next to Make Reservation or di
 
 
 
-Upon a successful reservation you will see your LED seat color or be asked to resubmit a new group size.
+Upon a successful reservation you will see your LED seat color or be asked to resubmit a new group size and seat preference.
 ![](http://i.imgur.com/sOhnsrN.jpg)
 
 
